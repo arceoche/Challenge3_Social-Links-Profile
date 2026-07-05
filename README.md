@@ -32,7 +32,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: (https://www.frontendmentor.io/solutions/responsive-profile-quick-bio-using-flexbox-VPrZzpoj1_)
+- Solution URL: (https://www.frontendmentor.io/solutions/responsive-profile-quick-bio-using-flexbox-oCOJzIeECo)
 - Live Site URL: (https://arceoche.github.io/Challenge3_Social-Links-Profile/)
 
 ## My process
